@@ -16,10 +16,12 @@ const ADMIN_EMAIL = "parasmahla444@gmail.com";
 const ADMIN_PASSWORD = "8890855731@Sanjay";
 
 const authSchema = z.object({
-  email: z.string().email("Please enter a valid email address").refine(
-    (email) => email === ADMIN_EMAIL, 
-    "Only the authorized admin email is allowed"
-  ),
+  email: z.string()
+    .email("Please enter a valid email address")
+    .refine(
+      (email) => email === ADMIN_EMAIL || email === "",
+      "Only the authorized admin email is allowed"
+    ),
   password: z.string().min(6, "Password must be at least 6 characters"),
 });
 
