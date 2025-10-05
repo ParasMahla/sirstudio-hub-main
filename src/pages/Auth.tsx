@@ -160,7 +160,9 @@ const Auth = () => {
               </form>
             </Form>
 
-            <div className="mt-6 text-center">
+
+
+            {/* <div className="mt-6 text-center">
               <Button
                 variant="outline"
                 onClick={handleQuickLogin}
@@ -168,7 +170,8 @@ const Auth = () => {
               >
                 Quick Admin Login
               </Button>
-            </div>
+            </div> */}
+
 
             <div className="mt-4 text-center">
               <Button
