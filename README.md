@@ -1,17 +1,25 @@
-# Welcome to your  project
+# Welcome to My project
 
 ## Project info
 
+| Attribute | Details |
+| :--- | :--- |
+| **Project Name** | SirStudio Hub |
+| **Type** | Modern Web Application |
+| **Description** | A responsive, high-performance web platform designed to **manage academic workflows, connect students with expert thesis and research support, and visualize statistical data**. Built to demonstrate best practices in modern frontend architecture. |
+| **Key Features** | • Real-time state management<br>• Responsive UI with Tailwind CSS & shadcn-ui<br>• Type-safe development with TypeScript<br>• Fast build pipeline via Vite |
+| **Tech Stack** | React, TypeScript, Vite, Tailwind CSS, shadcn-ui |
+| **Status** | Live |
+| **Live Demo** | [https://www.sirstudio.in/](https://www.sirstudio.in/) |
+| **Repository** | [https://github.com/ParasMahla/sirstudio-hub-main](https://github.com/ParasMahla/sirstudio-hub-main) |
 
 ## How can I edit this code?
 
 There are several ways of editing your application.
 
-Changes made via Lovable will be committed automatically to this repo.
-
 **Use your preferred IDE**
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+If you want to work locally using your own IDE, you can clone this repo and push changes. 
 
 The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
 
@@ -55,12 +63,7 @@ This project is built with:
 - shadcn-ui
 - Tailwind CSS
 
-## How can I deploy this project?
-
-
-
-
-Yes, you can!
+##  project Deployment Steps?
 
 To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
 
