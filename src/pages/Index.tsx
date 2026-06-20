@@ -88,7 +88,7 @@ const FEATURES = [
   { icon: Shield, title: "Secure & Confidential", desc: "Your data and work remain completely private" },
   { icon: Zap, title: "Lightning Fast", desc: "Quality work delivered within your timeline" },
   { icon: Target, title: "Tailored Solutions", desc: "Customized approach for your specific needs" },
-  { icon: TrendingUp, title: "Proven Excellence", desc: "Track record of academic success" },
+  { icon: TrendingUp, title: "Proven Excellence", desc: "Track record of academic success." },
 ];
 
 const TESTIMONIALS = [
